@@ -1,4 +1,6 @@
 # Debian / Ubuntu Java
+export MAVEN_OPTS="--enable-native-access=ALL-UNNAMED"
+
 function _clean_java_env {
     export MANPATH=$(sed -r -e 's~:/usr/lib/jvm/[^:]+~~g' -e 's/:+/:/g' -e 's/^:|:$//g' <<<":$MANPATH")
     test -n "$JAVA_HOME" && export PATH="$(tr : \\n <<<"$PATH" | grep -v ^$JAVA_HOME/ | tr \\n :)"
