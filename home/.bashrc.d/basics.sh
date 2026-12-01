@@ -8,6 +8,8 @@ grep :~/bin: <<<":$PATH:" >/dev/null || export PATH=~/bin:"$PATH"
 
 export AUTOSSH_MAXSTART=666
 export AUTOSSH_PORT=61443
+export GRAFANA_USAGE_STATS=disabled
+export DO_NOT_TRACK=1
 
 case "$TERM" in
     xterm*) export TERM=xterm-256color ;;
