@@ -13,6 +13,10 @@ Upgrade dependencies
     uv lock --upgrade-group dev
     uv lock
 
+Test a project's lower-bound versions to ensure all supported dependencies actually pass.
+
+    uv run --resolution lowest-direct --isolated pytest
+
 ## Projects
 
 Create a new project, add dependencies, and run a command in its environment.
