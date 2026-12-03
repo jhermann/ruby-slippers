@@ -1,0 +1,7 @@
+#! /usr/bin/env bash
+#
+# Wrapper for OpenSCAD that sets "local"
+#
+set -e
+##exec _openscad -D local=true "$@"
+exec ~/.local/bin/_openscad-2026.11-RC0/usr/bin/openscad -D local=true "$@"
